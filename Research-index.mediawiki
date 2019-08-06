@@ -3,12 +3,18 @@ Research is intended to help creating a realistic and coherent historical backgr
 Documentation about pages in Research Category start with various external links to resources you can find on The Internet, books, documentaries, etc. The key isn't to create an exhaustive wiki, rather to regroup useful information that might be of some use when creating the mod.
 
 = Civilizations =
-== Society ==
+== Society overview ==
 * [[Research:Carthage|Carthage]]
 * [[Research:Ancient Egypt|Late Period of Ancient Egypt]]
 * [[Research:Greek Civ.|Classical Period of Ancient Greece]]
 * [[Research:Etruscan Civ.|Etruscan Civilization]]
 * [[Research:Persia|Aechemenid Empire (Persia)]]
+=== Ethic and Moral ===
+* [[Research:Ethic in Carthage|Ethic in Carthage]]
+* [[Research:Ethic in Ancient Egypt|Ethic in Ancient Egypt]]
+* [[Research:Ethic in Ancient Greece|Ethic in Ancient Greece]]
+* [[Research:Ethic in Etruscans|Ethic in Etruscans]]
+* [[Research:Ethic in Persia|Ethic in Persia]]
 
 == Military ==
 * [[Research:Military of Carthage|Military of Carthage]]
@@ -34,6 +40,7 @@ This section refers to the Lore of ancient mythology, all the stories about gods
 * [[Research:Myths of Persia|Myths and Legends of Persia]]
 === Religion ===
 This refers to how these civilizations were practicing their religions and what effects it had on them.
+
 
 = Biology =
 == Fauna ==
