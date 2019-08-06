@@ -1,5 +1,6 @@
-Documentation about pages in Research Category must start with various external links to resources you can find on The Internet, books, documentaries, etc. Content of Research pages must be related to the upcoming or existing content of the game.
+Research is intended to help creating a realistic and coherent historical background a pages must be related to the upcoming or existing content of the game.
 
+Documentation about pages in Research Category must start with various external links to resources you can find on The Internet, books, documentaries, etc.
 = Civilizations =
 == Society ==
 * [[Research:Carthage|Carthage]]
@@ -16,6 +17,13 @@ Documentation about pages in Research Category must start with various external 
 * [[Research:Military of Persia|Military of Persia]]
 
 == Architecture & Urban Planning ==
+* [[Research:Architecture of Carthage|Military of Carthage]]
+* [[Research:Architecture of Ancient Egypt|Military of Ancient Egypt]]
+* [[Research:Architecture of Ancient Greece|Military of Ancient Greece]]
+* [[Research:Architecture of Etruscans|Military of Etruscans]]
+* [[Research:Military of Persia|Military of Persia]]
+
+== Myths and Religions ==
 * [[Research:Architecture of Carthage|Military of Carthage]]
 * [[Research:Architecture of Ancient Egypt|Military of Ancient Egypt]]
 * [[Research:Architecture of Ancient Greece|Military of Ancient Greece]]
