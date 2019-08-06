@@ -1,6 +1,8 @@
-Research is intended to help creating a realistic and coherent historical background. Pages on this index are related to the upcoming or existing content of the mod.
+Searching for sources and informations is a first and vital step before creating the content of the game. It takes an important part in modding. Research is intended to help creating a realistic and coherent historical background.
 
-Documentation about pages in Research Category start with various external links to resources you can find on The Internet, books, documentaries, etc. The key isn't to create an exhaustive wiki, rather to regroup useful information that might be of some use when creating the mod.
+Pages on this index are related to the future, upcoming or existing content of the mod.
+
+Documentation about pages in Research Category start with various external links to resources you can find on The Internet, books, documentaries, etc. The key isn't to create an exhaustive wiki, rather to regroup useful information that would be of some use when creating the mod.
 
 = Civilizations =
 == Society overview ==
