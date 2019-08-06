@@ -18,18 +18,22 @@ Documentation about pages in Research Category start with various external links
 * [[Research:Military of Persia|Military of Persia]]
 
 == Architecture & Urban Planning ==
-* [[Research:Architecture of Carthage|Military of Carthage]]
-* [[Research:Architecture of Ancient Egypt|Military of Ancient Egypt]]
-* [[Research:Architecture of Ancient Greece|Military of Ancient Greece]]
-* [[Research:Architecture of Etruscans|Military of Etruscans]]
-* [[Research:Military of Persia|Military of Persia]]
+* [[Research:Architecture of Carthage|Architecture of Carthage]]
+* [[Research:Architecture of Ancient Egypt|Architecture of Ancient Egypt]]
+* [[Research:Architecture of Ancient Greece|Architecture of Ancient Greece]]
+* [[Research:Architecture of Etruscans|Architecture of Etruscans]]
+* [[Research:Architecture of Persia|Architecture of Persia]]
 
 == Myths and Religions ==
-* [[Research:Architecture of Carthage|Military of Carthage]]
-* [[Research:Architecture of Ancient Egypt|Military of Ancient Egypt]]
-* [[Research:Architecture of Ancient Greece|Military of Ancient Greece]]
-* [[Research:Architecture of Etruscans|Military of Etruscans]]
-* [[Research:Military of Persia|Military of Persia]]
+=== Mythology ===
+This section refers to the Lore of ancient mythology, all the stories about gods, heroes and creatures
+* [[Research:Myths of Carthage|Myths and Legends of Carthage]]
+* [[Research:Myths of Ancient Egypt|Myths and Legends of Ancient Egypt]]
+* [[Research:Myths of Ancient Greece|Myths and Legends of Ancient Greece]]
+* [[Research:Myths of Etruscans|Myths and Legends of Etruscans]]
+* [[Research:Myths of Persia|Myths and Legends of Persia]]
+=== Religion ===
+This refers to how these civilizations were practicing their religions and what effects it had on them.
 
 = Biology =
 == Fauna ==
