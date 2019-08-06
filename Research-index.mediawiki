@@ -1,6 +1,7 @@
-Research is intended to help creating a realistic and coherent historical background a pages must be related to the upcoming or existing content of the game.
+Research is intended to help creating a realistic and coherent historical background. Pages on this index are related to the upcoming or existing content of the mod.
 
-Documentation about pages in Research Category must start with various external links to resources you can find on The Internet, books, documentaries, etc.
+Documentation about pages in Research Category start with various external links to resources you can find on The Internet, books, documentaries, etc. The key isn't to create an exhaustive wiki, rather to regroup useful information that might be of some use when creating the mod.
+
 = Civilizations =
 == Society ==
 * [[Research:Carthage|Carthage]]
@@ -35,9 +36,20 @@ Documentation about pages in Research Category must start with various external 
 == Flora ==
 
 = Biomes and Climates =
-[[Research:Climates|Climates across mediterranea]]
+* [[Research:Climates|Climates across mediterranea]]
 
-= Minerals =
-== Ores and Metals ==
-=== Currencies ===
-== Stones ==
+= Materials =
+== Metals ==
+* Metals
+* Currencies
+* Metal working
+== Geology ==
+* Stones
+* Gems
+* Ore
+== MISC ==
+* Wood
+* Glass
+* Leather 
+* Cloth
+* Bones & Shells
