@@ -1,0 +1,35 @@
+Documentation about pages in Research Category must start with various external links to resources you can find on The Internet, books, documentaries, etc. Content of Research pages must be related to the upcoming or existing content of the game.
+
+= Civilizations =
+== Society ==
+* [[Research:Carthage|Carthage]]
+* [[Research:Ancient Egypt|Late Period of Ancient Egypt]]
+* [[Research:Greek Civ.|Classical Period of Ancient Greece]]
+* [[Research:Etruscan Civ.|Etruscan Civilization]]
+* [[Research:Persia|Aechemenid Empire (Persia)]]
+
+== Military ==
+* [[Research:Military of Carthage|Military of Carthage]]
+* [[Research:Military of Ancient Egypt|Military of Ancient Egypt]]
+* [[Research:Military of Ancient Greece|Military of Ancient Greece]]
+* [[Research:Military of Etruscans|Military of Etruscans]]
+* [[Research:Military of Persia|Military of Persia]]
+
+== Architecture & Urban Planning ==
+* [[Research:Architecture of Carthage|Military of Carthage]]
+* [[Research:Architecture of Ancient Egypt|Military of Ancient Egypt]]
+* [[Research:Architecture of Ancient Greece|Military of Ancient Greece]]
+* [[Research:Architecture of Etruscans|Military of Etruscans]]
+* [[Research:Military of Persia|Military of Persia]]
+
+= Biology =
+== Fauna ==
+== Flora ==
+
+= Biomes and Climates =
+[[Research:Climates|Climates across mediterranea]]
+
+= Minerals =
+== Ores and Metals ==
+=== Currencies ===
+== Stones ==
