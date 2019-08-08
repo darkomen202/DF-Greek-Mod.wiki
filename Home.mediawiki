@@ -1,6 +1,5 @@
 Welcome to the DF-Greek-Mod wiki!
 
-Here you can find various informations about creating the mod.
-
+The purpose of this wiki is to keep and organize all the important informations for the modders (and maybe for the player too)
 * [[Research index]] - Researching informations about history is the key of any historical project.
 * [[Modding Documentation]] - All about dwarf fortress modding related to this mod.
