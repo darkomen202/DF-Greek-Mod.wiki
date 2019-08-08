@@ -1,0 +1,19 @@
+= Interresting tokens and Usage =
+== Biomes and Populations ==
+<blockquote>
+'''EXCLUSIVE_START_BIOME''' determines the biome or biomes where the civ can start out.  A civ can have more than one EXCLUSIVE_START_BIOME.<br/><br/>
+'''SETTLEMENT_BIOME''' determines where a civ can settle.  As a civ spreads out, it will build sites in areas it controls, provided it also has a SETTLEMENT_BIOME tag matching that region.  There is no technical difference between a civ's initial site and those it settles in later; vanilla dwarves will build hillocks for their settlements because CAVE_DETAILED always builds hillocks for non-mountain sites and mountain halls for mountain sites.<br/><br/>
+'''BIOME_SUPPORT''' determines how the civ spreads out.  When the world is first generated, a civ's initial settlement is placed in one of its valid starting biomes.  The civ's "sphere of influence" (which can be viewed in Legends Mode) then spreads out from the starting point based on their BIOME_SUPPORT tags.  Each BIOME_SUPPORT tag represents how 'easy' it is for the civ to travel over or control that particular type of area, which are averaged out against each other.<br/><br/>
+For example, if a civ has [BIOME_SUPPORT:ANY_FOREST:3] and [BIOME_SUPPORT:ANY_DESERT:1], that means the civ will spread through forests 3 times as fast as it spreads through deserts.  If the numbers were replaced with 300 and 100, it would have the same effect.  If a civ has no BIOME_SUPPORT tag for a particular biome, that biome will effectively act as a 'wall' for the civ's spread.</blockquote>-- ''Civilization cookbook''<br/><br/>
+
+As the different civilizations of the mod came from different regions, the climate was different too, so each civ should start in an accurate climate and spread too..
+
+<blockquote>'''MAX_STARTING_CIV_NUMBER''', MAX_POP_NUMBER, and MAX_SITE_POP_NUMBER also affect how common a race will be, and how easily they will spread.<br/>
+MAX_STARTING_CIV_NUMBER places a limit on the number of individual civs of that entity will be created.  Note that, depending on how many races you have, and how many civs are allowed by worldgen parameters, this number may or may not have an actual effect.  Worldgen creates civs by passing down the entity list, adding one civ of each type with each pass, until the maximum civ number for the world is reached.<br/><br/>
+'''MAX_POP_NUMBER''' places an approximate limit on the number of individuals per civ.  The actual max population for a given entity is the MAX_POP_NUMBER multiplied by the number of civs that entity has.
+MAX_SITE_POP_NUMBER places an approximate limit on the number of individuals that can live in a site.  The closer a site is to reaching its limit, the more likely it is for a new site to be created.</blockquote>
+''-- Civilization Cookbook''<br/><br/>
+
+This is fairly important to manage accurately how different political systems were by that time. Ancient Greece before Alexander was composed of many city-states they called "Polis". Persia was one big empire, like Carthage. Egypt was a kingdom. But Etruscans Seemed organized like greek people, with many little states connected altogether. It's very important to understand that what the game calls "civilizations" is, in fact, much more like a State, with a ruler and internal peace. It's not the case of Ancient greek civ, where internal wars  were legion and where each city had its own rules/ruler. With these tokens, simulating this shouldn't be a problem.
+
+More details about how these tokens interract with each other in the [http://www.bay12forums.com/smf/index.php?topic=148282.0 Civilization Cookbook] (Bay12 Forums)
