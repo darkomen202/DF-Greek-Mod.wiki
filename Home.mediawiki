@@ -2,5 +2,5 @@ Welcome to the DF-Greek-Mod wiki!
 
 Here you can find various informations about creating the mod.
 
-* [[Research|Research index]] - Researching informations about history is the key of any historical project.
+* [[Research index]] - Researching informations about history is the key of any historical project.
 * [[Modding Documentation]] - All about dwarf fortress modding related to this mod.
