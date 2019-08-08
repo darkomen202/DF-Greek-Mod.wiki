@@ -1,5 +1,5 @@
 Portail Pages : 
 
-[[home]]<br/>
+[[Home]]<br/>
 [[Research index]]<br/>
 [[Modding Documentation]]
