@@ -1,0 +1,1 @@
+The Haruspices, common in Rome, found their origin in Etruscan civilization. Sacrifices were common amongst etruscan people.
