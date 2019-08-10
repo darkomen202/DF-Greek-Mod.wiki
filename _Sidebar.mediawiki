@@ -2,4 +2,6 @@
 Portail Pages :<br/> 
 [[Home|Main page]]<br/>
 [[Research index]]<br/>
-[[Modding Documentation]]<br/>
+[[Modding Documentation]]<br/><br/>
+Links :<br/>
+[http://www.bay12forums.com/smf/index.php?topic=174422.0 mod Thread] on bay12forums.com
