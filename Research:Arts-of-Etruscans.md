@@ -1,1 +1,0 @@
-Arts of etruscans are well known from the exploration of tumbs. They were largely developped within etruscan society. Etruscan litterature disappeared, not a single book of etruscan litterature is known nowadays, even though the etruscan writing system widely inspired the latin one.
