@@ -4,63 +4,88 @@ Pages on this index are related to the future, upcoming or existing content of t
 
 Documentation about pages in Research Category start with various external links to resources you can find on The Internet, books, documentaries, etc. The key isn't to create an exhaustive wiki, rather to regroup useful information that would be of some use when creating the mod.
 
-= Civilizations =
-== Society overview ==
+
+
+= 1. CIVILIZATIONS =
+
+== 1.1. Society overview ==
 * [[Research:Carthage|Carthage]]
 * [[Research:Ancient Egypt|Late Period of Ancient Egypt]]
 * [[Research:Greek Civ.|Classical Period of Ancient Greece]]
 * [[Research:Etruscan Civ.|Etruscan Civilization]]
 * [[Research:Persia|Achaemenid Empire (Persia)]]
-=== Ethic and Moral ===
+==== 1.1.1. Ethic and Moral ====
 * [[Research:Ethic in Carthage|Ethic in Carthage]]
 * [[Research:Ethic in Ancient Egypt|Ethic in Ancient Egypt]]
 * [[Research:Ethic in Ancient Greece|Ethic in Ancient Greece]]
 * [[Research:Ethic of Etruscans|Ethic of Etruscans]]
 * [[Research:Ethic in Persia|Ethic in Persia]]
 
-== Military ==
+== 1.2. Military ==
 * [[Research:Military of Carthage|Military of Carthage]]
 * [[Research:Military of Ancient Egypt|Military of Ancient Egypt]]
 * [[Research:Military of Ancient Greece|Military of Ancient Greece]]
 * [[Research:Military of Etruscans|Military of Etruscans]]
 * [[Research:Military of Persia|Military of Persia]]
 
-== Architecture & Urban Planning ==
+== 1.3. Arts, craft ==
+==== 1.3.1. Craft ====
+* [[Research:Craft of Carthage|Craft of Carthage]]
+* [[Research:Craft of Ancient Egypt|Craft of Ancient Egypt]]
+* [[Research:Craft of Ancient Greece|Craft of Ancient Greece]]
+* [[Research:Craft of Etruscans|Craft of Etruscans]]
+* [[Research:Craft of Persia|Craft of Persia]]
+==== 1.3.2. Arts ====
+* [[Research:Arts of Carthage|Arts of Carthage]]
+* [[Research:Arts of Ancient Egypt|Arts of Ancient Egypt]]
+* [[Research:Arts of Ancient Greece|Arts of Ancient Greece]]
+* [[Research:Arts of Etruscans|Arts of Etruscans]]
+* [[Research:Arts of Persia|Arts of Persia]]
+
+== 1.4. Architecture & Urban Planning ==
 * [[Research:Architecture of Carthage|Architecture of Carthage]]
 * [[Research:Architecture of Ancient Egypt|Architecture of Ancient Egypt]]
 * [[Research:Architecture of Ancient Greece|Architecture of Ancient Greece]]
 * [[Research:Architecture of Etruscans|Architecture of Etruscans]]
 * [[Research:Architecture of Persia|Architecture of Persia]]
 
-== Myths and Religions ==
-=== Mythology ===
+== 1.5. Myths and Religions ==
+==== 1.5.1. Mythology ====
 This section refers to the Lore of ancient mythology, all the stories about gods, heroes and creatures
 * [[Research:Myths of Carthage|Myths and Legends of Carthage]]
 * [[Research:Myths of Ancient Egypt|Myths and Legends of Ancient Egypt]]
 * [[Research:Myths of Ancient Greece|Myths and Legends of Ancient Greece]]
 * [[Research:Myths of Etruscans|Myths and Legends of Etruscans]]
 * [[Research:Myths of Persia|Myths and Legends of Persia]]
-=== Religion ===
+==== 1.5.2. Religion ====
 This refers to how these civilizations were practicing their religions and what effects it had on them.
 
 
-= Biology =
-== Fauna ==
-== Flora ==
 
-= Biomes and Climates =
+= 2. BIOLOGY =
+== 2.1. Fauna ==
+== 2.2. Flora ==
+
+
+
+= 3. BIOMES & CLIMATE =
 * [[Research:Climates|Climates across mediterranea]]
 
-= Materials =
-== Metals ==
+
+
+= 4. MATERIALS =
+
+== 4.1. Metals ==
 * Metals
 * Currencies
 * Metal working
-== Geology ==
+
+== 4.2. Geology ==
 * Stones
 * Gems
 * Ore
-== MISC ==
+
+== 4.3. MISC ==
 * Wood
 * Glass
 * Leather 
