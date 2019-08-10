@@ -15,7 +15,7 @@ Documentation about pages in Research Category start with various external links
 * [[Research:Ethic in Carthage|Ethic in Carthage]]
 * [[Research:Ethic in Ancient Egypt|Ethic in Ancient Egypt]]
 * [[Research:Ethic in Ancient Greece|Ethic in Ancient Greece]]
-* [[Research:Ethic in Etruscans|Ethic in Etruscans]]
+* [[Research:Ethic of Etruscans|Ethic of Etruscans]]
 * [[Research:Ethic in Persia|Ethic in Persia]]
 
 == Military ==
