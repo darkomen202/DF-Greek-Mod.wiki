@@ -60,7 +60,7 @@ This section refers to the Lore of ancient mythology, all the stories about gods
 ==== 1.5.2. Religion ====
 This refers to how these civilizations were practicing their religions and what effects it had on them.
 
-== Habits and customs ==
+== 1.6. Habits and customs ==
 * [[Research:Customs of Carthage|Customs of Carthage]]
 * [[Research:Customs of Ancient Egypt|Customs of Ancient Egypt]]
 * [[Research:Customs of Ancient Greece|Customs of Ancient Greece]]
