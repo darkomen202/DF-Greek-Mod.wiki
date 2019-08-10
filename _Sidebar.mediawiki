@@ -1,7 +1,7 @@
 [https://github.com/darkomen202/DF-Greek-Mod/wiki/_history Recent changes]<br/><br/>
-Portail Pages :<br/> 
+'''Portail Pages :'''<br/> 
 [[Home|Main page]]<br/>
 [[Research index]]<br/>
 [[Modding Documentation]]<br/><br/>
-Links :<br/>
+'''Links :'''<br/>
 [http://www.bay12forums.com/smf/index.php?topic=174422.0 mod Thread] on bay12forums.com
