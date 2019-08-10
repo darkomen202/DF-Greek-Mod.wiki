@@ -1,0 +1,1 @@
+Etruscans were used to celebrate a lot of events. They enjoyed a lot parties, so they were frequent.
