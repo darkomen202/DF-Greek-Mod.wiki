@@ -3,5 +3,5 @@
 = Rainfall =
 [https://www.eldoradoweather.com/climate/world-maps/world-annual-precip-map.html Average Annual precipitations] on eldoradoweather.com
 = Biomes =
-[https://en.wikipedia.org/wiki/Biome#/media/File:Vegetation.png Biomes Vegetation map]
+[https://en.wikipedia.org/wiki/Biome#/media/File:Vegetation.png Biomes Vegetation map]<br/>
 [https://en.wikipedia.org/wiki/K%C3%B6ppen_climate_classification Köppen classification map] on Wikipedia EN
