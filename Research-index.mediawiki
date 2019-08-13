@@ -28,8 +28,8 @@ Documentation about pages in Research Category start with various external links
 * [[Research:Military of Etruscans|Military of Etruscans]]
 * [[Research:Military of Persia|Military of Persia]]
 
-== 1.3. Arts, craft ==
-==== 1.3.1. Craft ====
+== 1.3. Activities ==
+==== 1.3.1. Craft & Trade ====
 * [[Research:Craft of Carthage|Craft of Carthage]]
 * [[Research:Craft of Ancient Egypt|Craft of Ancient Egypt]]
 * [[Research:Craft of Ancient Greece|Craft of Ancient Greece]]
