@@ -2,4 +2,4 @@
 * [[Creating civilizations]]
 * [[Advanced World Gen]]
 = Miscellaneous =
-*[[Create a Map from Greyscale Highmap]]
+*[[Create a Map from Greyscale Heightmap]]
